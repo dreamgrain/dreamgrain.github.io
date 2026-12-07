@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -93,16 +94,15 @@
     cursor: pointer;
   }
 
+  /* Captions appear instantly on hover */
   .caption {
     margin-top: 6px;
     color: #3b3b55;
-    transform: translateY(20px);
+    transform: none;
     opacity: 0;
-    transition: transform 0.3s ease, opacity 0.3s ease;
   }
 
   .thumb:hover .caption {
-    transform: translateY(0);
     opacity: 1;
   }
 
